@@ -1,0 +1,13 @@
+student_id,name,attendance_pct,fees_paid,no_dues_cleared,disciplinary_hold,medical_exemption,prerequisites_met,min_internal_score,lab_completed
+S101,Aarav Menon,88.5,True,True,False,False,True,68,True
+S102,Diya Nair,69.0,True,True,False,True,True,61,True
+S103,Rohan Kulkarni,62.0,True,True,False,False,True,55,True
+S104,Meera Iyer,91.0,False,True,False,False,True,79,True
+S105,Karthik Rao,82.0,True,False,False,False,True,52,True
+S106,Ananya Sharma,78.0,True,True,True,False,True,70,True
+S107,Vikram Das,76.5,True,True,False,False,False,64,True
+S108,Sneha Patel,84.0,True,True,False,False,True,38,True
+S109,Ishaan Verma,94.0,True,True,False,False,True,82,False
+S110,Neha Reddy,74.0,True,True,False,True,True,47,True
+S111,Arjun Joshi,66.0,False,False,True,False,False,34,False
+S112,Priya Kapoor,79.5,True,True,False,False,True,59,True
